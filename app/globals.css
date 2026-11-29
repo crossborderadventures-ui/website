@@ -141,3 +141,35 @@
  .section-page-cta h2{font-size:38px}
 }
 @media(max-width:390px){.section-hero h1{font-size:47px}.section-page-card-image{height:285px}}
+
+
+/* Seven-section navigation and dedicated service page refinements */
+.topbar{gap:clamp(10px,1.2vw,22px);padding-left:3.4%;padding-right:3.4%}
+.wordmark-header .wordmark-logo{width:clamp(145px,14vw,205px)}
+.topbar .desktop-nav{gap:clamp(8px,1.05vw,17px)}
+.topbar .desktop-nav a{font-size:clamp(8px,.72vw,10.5px);letter-spacing:.025em}
+.nav-social{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.nav-social a{width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;color:#c6a15b;border:1px solid rgba(198,161,91,.55);border-radius:50%;transition:background .2s,color .2s,border-color .2s}
+.nav-social a:hover{background:#a77819;border-color:#a77819;color:#111214}
+.nav-social svg{width:16px;height:16px}
+.mobile-nav-social{display:flex;gap:18px;padding:18px 0 4px}
+.mobile-nav-social a{display:flex;align-items:center;gap:8px;color:#c6a15b;border:0;font-size:10px}
+.mobile-nav-social svg{width:19px;height:19px}
+.section-page-cta .contact-social-actions{display:flex;justify-content:center;gap:24px;margin-top:25px}
+.section-page-cta .contact-social-actions a{font:700 10px Manrope,sans-serif;letter-spacing:.1em;color:#c6a15b}
+@media(max-width:1250px){
+ .topbar{gap:10px;padding-left:2.4%;padding-right:2.4%}
+ .wordmark-header .wordmark-logo{width:145px}
+ .topbar .desktop-nav{gap:8px}
+ .topbar .desktop-nav a{font-size:8px;letter-spacing:0}
+ .nav-social{gap:6px}
+ .nav-social a{width:28px;height:28px}
+ .nav-social svg{width:14px;height:14px}
+}
+@media(max-width:980px){
+ .topbar .desktop-nav,.nav-social{display:none}
+ .topbar{padding:0 5%}
+ .wordmark-header .wordmark-logo{width:190px}
+ .menu{display:block;font-size:27px;padding:8px;color:#c6a15b}
+}
+@media(max-width:760px){.topbar{height:76px}.mobile-nav{top:76px}.mobile-nav-social a{padding:8px 0}}

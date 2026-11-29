@@ -17,7 +17,7 @@ export default function SiteFooter() {
       <div className="footer-bottom">
         <span>© 2026 CROSSBORDER ADVENTURES</span>
         <span>MADE FOR THE WAY OUT THERE.</span>
-        <a href="mailto:crossborderadventures@gmail.com?subject=Privacy%20policy">PRIVACY · CONTACT</a>
+        <a href="/contact-us">CONTACT US</a>
       </div>
     </footer>
   );
